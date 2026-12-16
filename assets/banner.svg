@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="330" viewBox="0 0 1100 330" role="img" aria-label="Hyung-Won Roh. Web, Security, AI.">
+  <style>
+    .name { font: 700 58px 'Pretendard', 'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #0B0F19; letter-spacing: -1px; }
+    .tag  { font: 600 21px 'Pretendard', 'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #2563EB; letter-spacing: 0.4px; }
+  </style>
+
+  <rect width="1100" height="330" rx="28" fill="#F7F9FC" />
+
+  <!-- 작은 그림: 터미널 창 + 방패 (웹 · 보안) -->
+  <g transform="translate(550 96)" aria-hidden="true">
+    <rect x="-48" y="-36" width="96" height="70" rx="14" fill="#FFFFFF" stroke="#CBD7E7" stroke-width="2" />
+    <line x1="-48" y1="-16" x2="48" y2="-16" stroke="#CBD7E7" stroke-width="2" />
+    <circle cx="-34" cy="-26" r="3.5" fill="#FF8F8F" />
+    <circle cx="-23" cy="-26" r="3.5" fill="#FFD37A" />
+    <circle cx="-12" cy="-26" r="3.5" fill="#86D3A4" />
+    <path d="M-31 -2 L-21 6 L-31 14" fill="none" stroke="#2F4A6D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="-15" y1="14" x2="1" y2="14" stroke="#2F4A6D" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M38 4 L56 10 V21 C56 32 48 39 38 43 C28 39 20 32 20 21 V10 Z" fill="#2563EB" stroke="#F7F9FC" stroke-width="3" />
+    <path d="M30 22 L36 28 L46 17" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <text class="name" x="550" y="212" text-anchor="middle">Hyung-Won Roh</text>
+
+  <rect x="430" y="238" width="240" height="46" rx="23" fill="#EAF2FF" />
+  <text class="tag" x="550" y="268" text-anchor="middle">Web · Security · AI</text>
+</svg>
